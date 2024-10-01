@@ -1,0 +1,1 @@
+Seja bem vindo ao repositório do StockMaster, projeto colaborativo do SENAI que se baseia em um web software de controle de estoque.
