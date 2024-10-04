@@ -12,3 +12,7 @@ Nessa seção estão os documentos associados ao projeto.
 
 https://docs.google.com/document/d/17IyaZgfJUdfH7zcs3Vo-Lf90CPaC6Em3Dz37a73j13g/edit?usp=sharing
 
+# Plano de negócio
+
+https://docs.google.com/document/d/1jl03ynOXkEZpZJ8rveby_nwMwOiv_aRAk33XLHC86ZE/edit?usp=sharing
+
